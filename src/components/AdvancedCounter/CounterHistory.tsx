@@ -1,4 +1,5 @@
 import type { CounterHistoryProps } from '../../types/index.ts';
+import './CounterHistory.css';
 
 const CounterHistory = ({ history }: CounterHistoryProps) => {
   if (history.length === 0) return null;
