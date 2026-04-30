@@ -1,4 +1,5 @@
 import type { CounterControlsProps } from '../../types/index.ts';
+import './CounterControls.css';
 
 const CounterControls = ({ step, setStep, increment, decrement, reset }: CounterControlsProps) => {
   return (
