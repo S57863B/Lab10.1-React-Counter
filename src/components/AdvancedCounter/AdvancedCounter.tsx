@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import CounterControls from './CounterControls.tsx';
 import CounterHistory from './CounterHistory.tsx';
+import './AdvancedCounter.css';
 
 const AdvancedCounter = () => {
   // 1. State Management
